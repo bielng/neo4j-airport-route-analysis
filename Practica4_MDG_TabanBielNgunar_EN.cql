@@ -1,5 +1,5 @@
 // PRACTICE 4 - Graph Mining - Path search algorithms
-// Student: Taban Biel Ngunar | ID: 762238 | Data Science and Engineering
+// Student: Taban Biel Ngunar | Data Science and Engineering
 // Database: airports (Neo4j)
 // database:  a dumpfile
 // 0.1 Drop old projections first, so this script can be run again
