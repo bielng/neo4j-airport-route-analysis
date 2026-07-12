@@ -2,7 +2,8 @@
 // Student: Taban Biel Ngunar | Data Science and Engineering
 // Database: airports (Neo4j)
 // database:  a dumpfile
-// 0.1 Drop old projections first, so this script can be run again
+
+
 CALL gds.graph.exists('airportsUndirected') YIELD exists
 WITH exists
 WHERE exists
