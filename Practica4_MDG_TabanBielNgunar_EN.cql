@@ -94,7 +94,7 @@ ORDER BY betweenness DESC
 LIMIT 1;
 
 // 4.2 Single-source shortest path to ALL reachable nodes (directed).
-//     Write the result as a new relationship type, same as we did in class
+//     
 //     with gds.allShortestPaths.delta.write.
 //     Replace 'GermanAirportName' with the Label you got in 4.1.
 MATCH (source:Airport {Label: 'Frankfurt'})
@@ -150,7 +150,7 @@ ORDER BY degree DESC
 LIMIT 1;
 
 // 5.3 Point-to-point shortest path, written to the graph (same pattern as the
-//     Ultron -> Cheetah example in class, using gds.shortestPath.dijkstra.write).
+//     using gds.shortestPath.dijkstra.write).
 //     Replace the two airport names with the ones found above.
 MATCH (source:Airport {Label: 'Paris'})
 MATCH (target:Airport {Label: 'Mexico City'})
